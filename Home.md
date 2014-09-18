@@ -6,5 +6,4 @@ Welcome to the CS361-SimpleGeometryProject wiki!
 1. [Архитектура проекта](https://github.com/julbinb/CS361-SimpleGeometryProject/wiki/Project-architecture)
 2. [Описание командного интерфейса](https://github.com/julbinb/CS361-SimpleGeometryProject/wiki/User-interface)
 
-### Задание ###
-Задание описано [здесь](https://github.com/julbinb/CS361-SimpleGeometryProject/wiki/Task).
+**Замечание.** В учебных целях модуль интерфейса содержит небольшие «ошибки».
