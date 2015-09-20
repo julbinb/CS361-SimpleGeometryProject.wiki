@@ -1,6 +1,6 @@
-Welcome to the CS361-SimpleGeometryProject wiki!
+Это вики репозитория `CS361-SimpleGeometryProject`, добро пожаловать!
 
-**SimpleGeometryProject** — демонстрационный проект для курса «CS361. Паттерны проектирования приложений» (модуль #1/ООП).
+**SimpleGeometryProject** — демонстрационный проект для курса «CS361. Паттерны проектирования приложений» (Модуль #1 :: ООП).
 
 ### Описание проекта ###
 1. [Архитектура проекта](https://github.com/julbinb/CS361-SimpleGeometryProject/wiki/Project-architecture)
