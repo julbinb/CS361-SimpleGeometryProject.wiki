@@ -31,4 +31,4 @@
 * `dist -1,5 0; 3,5 4,5`
 * `trngl.area 5 3 4`
 * `trngl.area $ -1,5 3 $ 2,5 3 $ 2,5 6`
-* `trngl.is-equl 6 6 6`
+* `trngl.is-eqil 6 6 6`
